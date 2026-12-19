@@ -11,6 +11,7 @@ use Stringkey\MapperBundle\Interface\MappableEntityInterface;
 use Stringkey\MapperBundle\Repository\MappableEntityRepository;
 use Symfony\Bridge\Doctrine\Types\UuidType;
 use Symfony\Component\Uid\Uuid;
+use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Table(name: 'mappable_entity')]
 #[ORM\Entity(repositoryClass: MappableEntityRepository::class)]

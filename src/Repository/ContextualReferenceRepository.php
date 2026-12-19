@@ -6,7 +6,7 @@ use App\Entity\ContextualReference;
 use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
 use Doctrine\ORM\QueryBuilder;
 use Doctrine\Persistence\ManagerRegistry;
-use Stringkey\MetadataCoreBundle\Entity\Context;
+use Stringkey\MapperBundle\Entity\Context;
 use Symfony\Bridge\Doctrine\Types\UuidType;
 
 /**
@@ -18,7 +18,7 @@ use Symfony\Bridge\Doctrine\Types\UuidType;
  */
 class ContextualReferenceRepository extends ServiceEntityRepository
 {
-    public const ALIAS = 'contextualReference';
+    public const string ALIAS = 'contextualReference';
 
     public function __construct(ManagerRegistry $registry)
     {

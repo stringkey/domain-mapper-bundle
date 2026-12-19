@@ -21,7 +21,7 @@ use Stringkey\MapperBundle\Interface\MappableEntityInterface;
  */
 class MappableEntityRepository extends ServiceEntityRepository
 {
-    public const ALIAS = 'mappableEntity';
+    public const string ALIAS = 'mappableEntity';
 
     public function __construct(ManagerRegistry $registry)
     {
